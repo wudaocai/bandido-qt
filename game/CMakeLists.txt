@@ -53,6 +53,27 @@ target_link_libraries(bandido PRIVATE bandido_ui)
 
 qt_add_executable(bandido_core_tests tests/core_tests.cpp)
 target_link_libraries(bandido_core_tests PRIVATE bandido_core Qt6::Test)
+qt_add_executable(bandida_tests tests/bandida_tests.cpp)
+target_link_libraries(bandida_tests PRIVATE bandido_core Qt6::Test)
+qt_add_executable(bandido_ui_tests tests/ui_tests.cpp)
+target_link_libraries(bandido_ui_tests PRIVATE bandido_ui Qt6::Test)
 
 enable_testing()
-add_test(NAME bandido_rules COMMAND bandido_core_tests)
+add_test(NAME bandido_rules COMMAND bandido_core_tests -o rules-tests.txt,txt)
+add_test(NAME bandida_rules COMMAND bandida_tests -o bandida-tests.txt,txt)
+add_test(NAME bandido_ui COMMAND bandido_ui_tests -o ui-tests.txt,txt
+    menuStartsGame selectRotateAndCommit illegalPlacementRejected hotseatConcealsHands
+    saveAndReload resultAndHome artAvailable cardBodyGeometry dragCommitsLegalDrop zoomAndKeyboard
+    introNavigationAndCancel animatedOpeningAndRefill animationInterruption
+    multiplayerAnimationPrivacy reducedMotionAndWindowResize graphicalMenuAndDragEasing rotatedDragDrop bandidaModesPlayable dragAfterAnimatedLoad
+    fanHandAndAutomaticExchange bandidaForcedActions mapAfterBrokenTool mapDisconnectedBoundary livingMenu discardMotion edgeCameraKeepsPlacement
+    menuClickAndWind titleBurstsWeeds cameraChangeBeforeDrag embeddedPanelsAndBounce skillCardToolTips)
+file(MAKE_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/test-tmp")
+set_tests_properties(bandido_rules bandida_rules bandido_ui PROPERTIES
+    ENVIRONMENT "QT_QPA_PLATFORM=offscreen;TEMP=${CMAKE_CURRENT_BINARY_DIR}/test-tmp;TMP=${CMAKE_CURRENT_BINARY_DIR}/test-tmp"
+)
+if(MINGW)
+    foreach(target bandido_core bandido_ui bandido bandido_core_tests bandida_tests bandido_ui_tests)
+        target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic)
+    endforeach()
+endif()

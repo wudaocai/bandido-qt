@@ -1,0 +1,491 @@
+{
+  "board": [
+    {
+      "card": 115,
+      "rotation": 2,
+      "side": 6,
+      "x": 6,
+      "y": 0
+    },
+    {
+      "card": 126,
+      "rotation": 0,
+      "side": 6,
+      "x": 0,
+      "y": 3
+    },
+    {
+      "card": 123,
+      "rotation": 2,
+      "side": 6,
+      "x": -3,
+      "y": -3
+    },
+    {
+      "card": 122,
+      "rotation": 1,
+      "side": 6,
+      "x": 6,
+      "y": 3
+    },
+    {
+      "card": 105,
+      "rotation": 3,
+      "side": 6,
+      "x": 9,
+      "y": 3
+    },
+    {
+      "card": 86,
+      "rotation": 2,
+      "side": 6,
+      "x": -6,
+      "y": 3
+    },
+    {
+      "card": 114,
+      "rotation": 3,
+      "side": 6,
+      "x": -6,
+      "y": 6
+    },
+    {
+      "card": 79,
+      "rotation": 1,
+      "side": 6,
+      "x": 3,
+      "y": -6
+    },
+    {
+      "card": 69,
+      "rotation": 0,
+      "side": 6,
+      "x": 6,
+      "y": -3
+    },
+    {
+      "card": 77,
+      "rotation": 0,
+      "side": 6,
+      "x": 6,
+      "y": -6
+    },
+    {
+      "card": 73,
+      "rotation": 3,
+      "side": 6,
+      "x": 12,
+      "y": -6
+    },
+    {
+      "card": 136,
+      "rotation": 0,
+      "side": 6,
+      "x": 15,
+      "y": -3
+    },
+    {
+      "card": 127,
+      "rotation": 1,
+      "side": 6,
+      "x": 15,
+      "y": -9
+    },
+    {
+      "card": 94,
+      "rotation": 0,
+      "side": 6,
+      "x": 9,
+      "y": -9
+    },
+    {
+      "card": 125,
+      "rotation": 0,
+      "side": 6,
+      "x": 21,
+      "y": -3
+    },
+    {
+      "card": 108,
+      "rotation": 1,
+      "side": 6,
+      "x": 18,
+      "y": -12
+    },
+    {
+      "card": 117,
+      "rotation": 0,
+      "side": 6,
+      "x": 3,
+      "y": -9
+    },
+    {
+      "card": 85,
+      "rotation": 1,
+      "side": 6,
+      "x": 0,
+      "y": -9
+    },
+    {
+      "card": 75,
+      "rotation": 0,
+      "side": 6,
+      "x": 6,
+      "y": -12
+    },
+    {
+      "card": 106,
+      "rotation": 2,
+      "side": 6,
+      "x": 9,
+      "y": -15
+    },
+    {
+      "card": 124,
+      "rotation": 3,
+      "side": 6,
+      "x": 0,
+      "y": -15
+    },
+    {
+      "card": 132,
+      "rotation": 0,
+      "side": 6,
+      "x": -6,
+      "y": -12
+    }
+  ],
+  "brokenTools": [
+    false
+  ],
+  "catalogHash": "9c1365fe83e0f559b5ae0b4ccdd1d99c4fdb37d19c7f9b519b4bc989e173fbd6",
+  "currentPlayer": 0,
+  "deck": [
+    76,
+    130,
+    88,
+    90,
+    74,
+    135,
+    87,
+    70,
+    93,
+    111,
+    129,
+    89,
+    91,
+    109,
+    119,
+    97,
+    102,
+    116,
+    71,
+    131,
+    84,
+    98,
+    120,
+    82,
+    99,
+    121,
+    83,
+    78,
+    107,
+    92,
+    100,
+    103,
+    81,
+    134,
+    137,
+    101,
+    139,
+    138,
+    96,
+    110,
+    95,
+    112
+  ],
+  "difficulty": 5,
+  "discardCursor": 1,
+  "discarded": [
+    133,
+    104,
+    113,
+    128
+  ],
+  "drawRemaining": 0,
+  "elapsedSeconds": 0,
+  "exchangeDraw": false,
+  "exchangePasses": 0,
+  "extraPlays": 0,
+  "forcedCard": -1,
+  "format": 2,
+  "mapCount": 3,
+  "mode": 3,
+  "outcome": 0,
+  "pendingRefill": 1,
+  "phase": 1,
+  "players": [
+    {
+      "hand": [
+        80,
+        118,
+        72
+      ],
+      "name": "Player 1"
+    }
+  ],
+  "reason": "",
+  "rules": "bandida-compatible-1",
+  "seed": 1079426312,
+  "silentOwner": -1,
+  "turn": 24,
+  "turnOwner": 0,
+  "history": [
+    {
+      "label": "Map boundary regression fixture",
+      "state": {
+        "board": [
+          {
+            "card": 115,
+            "rotation": 2,
+            "side": 6,
+            "x": 6,
+            "y": 0
+          },
+          {
+            "card": 126,
+            "rotation": 0,
+            "side": 6,
+            "x": 0,
+            "y": 3
+          },
+          {
+            "card": 123,
+            "rotation": 2,
+            "side": 6,
+            "x": -3,
+            "y": -3
+          },
+          {
+            "card": 122,
+            "rotation": 1,
+            "side": 6,
+            "x": 6,
+            "y": 3
+          },
+          {
+            "card": 105,
+            "rotation": 3,
+            "side": 6,
+            "x": 9,
+            "y": 3
+          },
+          {
+            "card": 86,
+            "rotation": 2,
+            "side": 6,
+            "x": -6,
+            "y": 3
+          },
+          {
+            "card": 114,
+            "rotation": 3,
+            "side": 6,
+            "x": -6,
+            "y": 6
+          },
+          {
+            "card": 79,
+            "rotation": 1,
+            "side": 6,
+            "x": 3,
+            "y": -6
+          },
+          {
+            "card": 69,
+            "rotation": 0,
+            "side": 6,
+            "x": 6,
+            "y": -3
+          },
+          {
+            "card": 77,
+            "rotation": 0,
+            "side": 6,
+            "x": 6,
+            "y": -6
+          },
+          {
+            "card": 73,
+            "rotation": 3,
+            "side": 6,
+            "x": 12,
+            "y": -6
+          },
+          {
+            "card": 136,
+            "rotation": 0,
+            "side": 6,
+            "x": 15,
+            "y": -3
+          },
+          {
+            "card": 127,
+            "rotation": 1,
+            "side": 6,
+            "x": 15,
+            "y": -9
+          },
+          {
+            "card": 94,
+            "rotation": 0,
+            "side": 6,
+            "x": 9,
+            "y": -9
+          },
+          {
+            "card": 125,
+            "rotation": 0,
+            "side": 6,
+            "x": 21,
+            "y": -3
+          },
+          {
+            "card": 108,
+            "rotation": 1,
+            "side": 6,
+            "x": 18,
+            "y": -12
+          },
+          {
+            "card": 117,
+            "rotation": 0,
+            "side": 6,
+            "x": 3,
+            "y": -9
+          },
+          {
+            "card": 85,
+            "rotation": 1,
+            "side": 6,
+            "x": 0,
+            "y": -9
+          },
+          {
+            "card": 75,
+            "rotation": 0,
+            "side": 6,
+            "x": 6,
+            "y": -12
+          },
+          {
+            "card": 106,
+            "rotation": 2,
+            "side": 6,
+            "x": 9,
+            "y": -15
+          },
+          {
+            "card": 124,
+            "rotation": 3,
+            "side": 6,
+            "x": 0,
+            "y": -15
+          },
+          {
+            "card": 132,
+            "rotation": 0,
+            "side": 6,
+            "x": -6,
+            "y": -12
+          }
+        ],
+        "brokenTools": [
+          false
+        ],
+        "catalogHash": "9c1365fe83e0f559b5ae0b4ccdd1d99c4fdb37d19c7f9b519b4bc989e173fbd6",
+        "currentPlayer": 0,
+        "deck": [
+          76,
+          130,
+          88,
+          90,
+          74,
+          135,
+          87,
+          70,
+          93,
+          111,
+          129,
+          89,
+          91,
+          109,
+          119,
+          97,
+          102,
+          116,
+          71,
+          131,
+          84,
+          98,
+          120,
+          82,
+          99,
+          121,
+          83,
+          78,
+          107,
+          92,
+          100,
+          103,
+          81,
+          134,
+          137,
+          101,
+          139,
+          138,
+          96,
+          110,
+          95,
+          112
+        ],
+        "difficulty": 5,
+        "discardCursor": 1,
+        "discarded": [
+          133,
+          104,
+          113,
+          128
+        ],
+        "drawRemaining": 0,
+        "elapsedSeconds": 0,
+        "exchangeDraw": false,
+        "exchangePasses": 0,
+        "extraPlays": 0,
+        "forcedCard": -1,
+        "format": 2,
+        "mapCount": 3,
+        "mode": 3,
+        "outcome": 0,
+        "pendingRefill": 1,
+        "phase": 1,
+        "players": [
+          {
+            "hand": [
+              80,
+              118,
+              72
+            ],
+            "name": "Player 1"
+          }
+        ],
+        "reason": "",
+        "rules": "bandida-compatible-1",
+        "seed": 1079426312,
+        "silentOwner": -1,
+        "turn": 24,
+        "turnOwner": 0
+      }
+    }
+  ]
+}
