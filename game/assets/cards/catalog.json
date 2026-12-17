@@ -1,0 +1,370 @@
+{
+  "version": "bandido31-2026.1",
+  "source": "https://github.com/JEdmario16/bandido-game/blob/master/bandido/core/definitions.py",
+  "verification": "31-pattern reference catalog; distribution cross-checked against BGA; physical tile-by-tile audit pending",
+  "cards": [
+    {
+      "id": "reverse_pi",
+      "name": "地道 01",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "111111",
+        "000000"
+      ]
+    },
+    {
+      "id": "left_t",
+      "name": "地道 02",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "011111",
+        "010000"
+      ]
+    },
+    {
+      "id": "long_l_corner",
+      "name": "地道 03",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "011111",
+        "000010"
+      ]
+    },
+    {
+      "id": "2_to_one",
+      "name": "地道 04",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011110",
+        "000010"
+      ]
+    },
+    {
+      "id": "2_to_one_reverse",
+      "name": "地道 05",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011110",
+        "010000"
+      ]
+    },
+    {
+      "id": "four_number",
+      "name": "地道 06",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011111",
+        "000010"
+      ]
+    },
+    {
+      "id": "top_to_bottom",
+      "name": "地道 07",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "011110",
+        "010000"
+      ]
+    },
+    {
+      "id": "top_to_bottom_reverse",
+      "name": "地道 08",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "011110",
+        "000010"
+      ]
+    },
+    {
+      "id": "one_left_two_bottom",
+      "name": "地道 09",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000000",
+        "011111",
+        "010010"
+      ]
+    },
+    {
+      "id": "one_left_two_bottom_reverse",
+      "name": "地道 10",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011111",
+        "000000"
+      ]
+    },
+    {
+      "id": "reverse_four_number",
+      "name": "地道 11",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "011111",
+        "010010"
+      ]
+    },
+    {
+      "id": "reverse_long_l_corner",
+      "name": "地道 12",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "111110",
+        "010000"
+      ]
+    },
+    {
+      "id": "one_number_two_left",
+      "name": "地道 13",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "011111",
+        "010010"
+      ]
+    },
+    {
+      "id": "one_numer_two_left_reverse",
+      "name": "地道 14",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011111",
+        "010000"
+      ]
+    },
+    {
+      "id": "l_corner_to_one",
+      "name": "地道 15",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "111110",
+        "000000"
+      ]
+    },
+    {
+      "id": "l_corner_to_one_reverse",
+      "name": "地道 16",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "011111",
+        "000000"
+      ]
+    },
+    {
+      "id": "u_turn",
+      "name": "地道 17",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011110",
+        "000000"
+      ]
+    },
+    {
+      "id": "h_letter",
+      "name": "地道 18",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011110",
+        "010010"
+      ]
+    },
+    {
+      "id": "straight_h",
+      "name": "地道 19",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000000",
+        "111111",
+        "000000"
+      ]
+    },
+    {
+      "id": "zweig",
+      "name": "地道 20",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "111111",
+        "000010"
+      ]
+    },
+    {
+      "id": "zweig_reverse",
+      "name": "地道 21",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "111111",
+        "010000"
+      ]
+    },
+    {
+      "id": "cruix",
+      "name": "地道 22",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "111111",
+        "010000"
+      ]
+    },
+    {
+      "id": "straight_one_up",
+      "name": "地道 23",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "000010",
+        "111111",
+        "000000"
+      ]
+    },
+    {
+      "id": "straight_one_up_left",
+      "name": "地道 24",
+      "count": 2,
+      "endTile": false,
+      "rows": [
+        "010000",
+        "111111",
+        "000000"
+      ]
+    },
+    {
+      "id": "l_corner_closer",
+      "name": "尽头 25",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "000010",
+        "011110",
+        "000000"
+      ]
+    },
+    {
+      "id": "l_corner_closer_reverse",
+      "name": "尽头 26",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "000000",
+        "011110",
+        "000010"
+      ]
+    },
+    {
+      "id": "cruix_closer",
+      "name": "尽头 27",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "010000",
+        "111110",
+        "010000"
+      ]
+    },
+    {
+      "id": "straight_closer",
+      "name": "尽头 28",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "000000",
+        "011111",
+        "000000"
+      ]
+    },
+    {
+      "id": "straight_one_up_closer",
+      "name": "尽头 29",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "000010",
+        "011111",
+        "000000"
+      ]
+    },
+    {
+      "id": "t_closer",
+      "name": "尽头 30",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "010000",
+        "011110",
+        "010000"
+      ]
+    },
+    {
+      "id": "straight_one_up_closer_reverse",
+      "name": "尽头 31",
+      "count": 3,
+      "endTile": true,
+      "rows": [
+        "010000",
+        "111110",
+        "000000"
+      ]
+    },
+    {
+      "id": "start_5",
+      "name": "班迪多 · 5 出口",
+      "count": 0,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "011111",
+        "010010"
+      ]
+    },
+    {
+      "id": "start_6",
+      "name": "班迪多 · 6 出口",
+      "count": 0,
+      "endTile": false,
+      "rows": [
+        "010010",
+        "111111",
+        "010010"
+      ]
+    }
+  ]
+}

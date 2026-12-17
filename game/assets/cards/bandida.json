@@ -1,0 +1,335 @@
+{
+  "version": "bandida-compatible57-v1",
+  "verification": "Compatible local deck. Exact physical tunnel shapes and object distribution are not verified.",
+  "cards": [
+    {
+      "id": "bandida_reverse_pi",
+      "base": "reverse_pi",
+      "name": "地道 1",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_left_t",
+      "base": "left_t",
+      "name": "地道 2",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_long_l_corner",
+      "base": "long_l_corner",
+      "name": "地道 3",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_2_to_one",
+      "base": "2_to_one",
+      "name": "地道 4",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_2_to_one_reverse",
+      "base": "2_to_one_reverse",
+      "name": "地道 5",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_four_number",
+      "base": "four_number",
+      "name": "地道 6",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_top_to_bottom",
+      "base": "top_to_bottom",
+      "name": "地道 7",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_top_to_bottom_reverse",
+      "base": "top_to_bottom_reverse",
+      "name": "地道 8",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_one_left_two_bottom",
+      "base": "one_left_two_bottom",
+      "name": "地道 9",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_one_left_two_bottom_reverse",
+      "base": "one_left_two_bottom_reverse",
+      "name": "地道 10",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_reverse_four_number",
+      "base": "reverse_four_number",
+      "name": "地道 11",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_reverse_long_l_corner",
+      "base": "reverse_long_l_corner",
+      "name": "地道 12",
+      "count": 1,
+      "effect": 0
+    },
+    {
+      "id": "bandida_one_number_two_left",
+      "base": "one_number_two_left",
+      "name": "地道 13",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_one_numer_two_left_reverse",
+      "base": "one_numer_two_left_reverse",
+      "name": "地道 14",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_l_corner_to_one",
+      "base": "l_corner_to_one",
+      "name": "地道 15",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_l_corner_to_one_reverse",
+      "base": "l_corner_to_one_reverse",
+      "name": "地道 16",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_u_turn",
+      "base": "u_turn",
+      "name": "地道 17",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_h_letter",
+      "base": "h_letter",
+      "name": "地道 18",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_h",
+      "base": "straight_h",
+      "name": "地道 19",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_zweig",
+      "base": "zweig",
+      "name": "地道 20",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_zweig_reverse",
+      "base": "zweig_reverse",
+      "name": "地道 21",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_cruix",
+      "base": "cruix",
+      "name": "地道 22",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_one_up",
+      "base": "straight_one_up",
+      "name": "地道 23",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_one_up_left",
+      "base": "straight_one_up_left",
+      "name": "地道 24",
+      "count": 2,
+      "effect": 0
+    },
+    {
+      "id": "bandida_l_corner_closer",
+      "base": "l_corner_closer",
+      "name": "地道 25",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_l_corner_closer_reverse",
+      "base": "l_corner_closer_reverse",
+      "name": "地道 26",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_cruix_closer",
+      "base": "cruix_closer",
+      "name": "地道 27",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_closer",
+      "base": "straight_closer",
+      "name": "地道 28",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_one_up_closer",
+      "base": "straight_one_up_closer",
+      "name": "地道 29",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_t_closer",
+      "base": "t_closer",
+      "name": "地道 30",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "bandida_straight_one_up_closer_reverse",
+      "base": "straight_one_up_closer_reverse",
+      "name": "地道 31",
+      "count": 3,
+      "effect": 0
+    },
+    {
+      "id": "object_1_0",
+      "base": "reverse_pi",
+      "name": "背包",
+      "count": 1,
+      "effect": 1
+    },
+    {
+      "id": "object_1_1",
+      "base": "left_t",
+      "name": "背包",
+      "count": 1,
+      "effect": 1
+    },
+    {
+      "id": "object_2_0",
+      "base": "2_to_one",
+      "name": "炸药",
+      "count": 1,
+      "effect": 2
+    },
+    {
+      "id": "object_2_1",
+      "base": "2_to_one_reverse",
+      "name": "炸药",
+      "count": 1,
+      "effect": 2
+    },
+    {
+      "id": "object_3_0",
+      "base": "top_to_bottom",
+      "name": "损坏工具",
+      "count": 1,
+      "effect": 3
+    },
+    {
+      "id": "object_3_1",
+      "base": "top_to_bottom_reverse",
+      "name": "损坏工具",
+      "count": 1,
+      "effect": 3
+    },
+    {
+      "id": "object_4_0",
+      "base": "one_left_two_bottom_reverse",
+      "name": "地图",
+      "count": 1,
+      "effect": 4
+    },
+    {
+      "id": "object_4_1",
+      "base": "reverse_four_number",
+      "name": "地图",
+      "count": 1,
+      "effect": 4
+    },
+    {
+      "id": "object_5_0",
+      "base": "one_number_two_left",
+      "name": "水瓶",
+      "count": 1,
+      "effect": 5
+    },
+    {
+      "id": "object_5_1",
+      "base": "one_numer_two_left_reverse",
+      "name": "水瓶",
+      "count": 1,
+      "effect": 5
+    },
+    {
+      "id": "alarm_hand",
+      "base": "reverse_pi",
+      "name": "警报 · 弃一张手牌",
+      "count": 1,
+      "effect": 6
+    },
+    {
+      "id": "alarm_deck",
+      "base": "left_t",
+      "name": "警报 · 弃五张牌",
+      "count": 1,
+      "effect": 7
+    },
+    {
+      "id": "ladder",
+      "base": "straight_closer",
+      "name": "逃脱梯子",
+      "count": 1,
+      "effect": 8
+    },
+    {
+      "id": "partner",
+      "base": "start_6",
+      "name": "班迪多 · 5 / 6 出口",
+      "count": 1,
+      "effect": 9
+    },
+    {
+      "id": "bandida_start_5",
+      "base": "start_5",
+      "name": "班迪妲 · 5 出口",
+      "count": 0,
+      "effect": 0
+    },
+    {
+      "id": "bandida_start_6",
+      "base": "start_6",
+      "name": "班迪妲 · 6 出口",
+      "count": 0,
+      "effect": 0
+    }
+  ]
+}

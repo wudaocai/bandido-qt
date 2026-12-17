@@ -1,0 +1,5 @@
+build*/
+.cache/
+*.user
+CMakeUserPresets.json
+*.autosave
